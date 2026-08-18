@@ -1,15 +1,14 @@
 # C++ Parking-Lot Management System
 
-A menu-driven academic capstone that models a configurable parking lot and its core user workflows.
+A C++ course capstone for a menu-driven parking lot with configurable rows and spots.
 
-## What it demonstrates
+## What is in it
 
-- Object-oriented design with `Vehicle` and `ParkingLot` classes
-- Constructors, encapsulated fields, getter methods, and object composition
-- A two-dimensional `std::vector` for row-and-spot storage
-- Nested iteration for searching, counting, status display, and persistence
-- Menu-driven input and text-file output
-- Edge-case handling for a full lot and an unknown vehicle owner
+- `Vehicle` and `ParkingLot` classes
+- A two-dimensional `std::vector` that represents rows and parking spots
+- Menu input for parking, releasing, counting, and displaying vehicles
+- A text-file export of occupied spaces
+- Checks for a full lot and an unknown vehicle owner
 
 ## Features
 
@@ -17,7 +16,7 @@ A menu-driven academic capstone that models a configurable parking lot and its c
 - Release a spot by owner name
 - Count available spaces
 - Print occupied-space details
-- Save the current lot state to `parking_data.txt`
+- Export occupied spaces to `parking_data.txt`
 
 ## Build and run
 
@@ -34,7 +33,7 @@ Run the focused behavior checks:
 make test
 ```
 
-The test target covers initial capacity, normal parking, full-lot handling, an unknown owner, releasing a vehicle, and text-file persistence.
+The test target checks initial capacity, parking, a full lot, an unknown owner, releasing a vehicle, and text-file export.
 
 To remove the compiled executable and generated data file:
 
@@ -42,10 +41,10 @@ To remove the compiled executable and generated data file:
 make clean
 ```
 
-## Verification
+## Checked behavior
 
-The project was compiled with `clang++ -std=c++17` and smoke-tested by parking a vehicle, checking availability, printing status, releasing the vehicle, and confirming that availability returned to the full 50 spaces. `make test` also checks the focused edge cases above.
+The program was compiled with `clang++ -std=c++17`. A manual run confirmed parking, availability, status display, release, and a return to 50 open spaces. `make test` covers the smaller test cases above.
 
-## Portfolio note
+## Scope
 
-This is a learning project. It demonstrates software fundamentals and workflow modeling; it is not presented as a production parking system.
+This project writes a readable parking report; it does not load a saved report back into the application.
