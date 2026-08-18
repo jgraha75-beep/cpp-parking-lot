@@ -28,6 +28,14 @@ make
 ./parking_lot
 ```
 
+Run the focused behavior checks:
+
+```bash
+make test
+```
+
+The test target covers initial capacity, normal parking, full-lot handling, an unknown owner, releasing a vehicle, and text-file persistence.
+
 To remove the compiled executable and generated data file:
 
 ```bash
@@ -36,7 +44,7 @@ make clean
 
 ## Verification
 
-The project was compiled with `clang++ -std=c++17` and smoke-tested by parking a vehicle, checking availability, printing status, releasing the vehicle, and confirming that availability returned to the full 50 spaces.
+The project was compiled with `clang++ -std=c++17` and smoke-tested by parking a vehicle, checking availability, printing status, releasing the vehicle, and confirming that availability returned to the full 50 spaces. `make test` also checks the focused edge cases above.
 
 ## Portfolio note
 
